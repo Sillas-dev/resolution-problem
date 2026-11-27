@@ -28,7 +28,7 @@ Função: decidir, com custo baixo e regra predefinida, se uma mudança no texto
 ## 4. Regras que valem para qualquer camada
 
 - **Uma mudança por versão-candidata** (a rodada 2 aplicou 8 juntas e não deixou contrafactual). Texto adicionado compensado por texto removido quando possível (orçamento: `SKILL.md` 119 linhas hoje).
-- **Backup antes de editar:** a pasta não é git. `ferramenta-versoes\vNN-FX\` (skill + references, templates, `tools\ps.py`, `tests\test_ps.py`, `HASHES.txt` com SHA256 de `SKILL.md` e `ps.py`). **Rollback** = restaurar a versão anterior.
+- **Backup antes de editar:** o git guarda só o estado atual. `ferramenta-versoes\vNN-FX\` (skill + references, templates, `tools\ps.py`, `tests\test_ps.py`, `HASHES.txt` com SHA256 de `SKILL.md` e `ps.py`). **Rollback** = restaurar a versão anterior.
 - **Reprovou, reverte.** Critérios de uma mudança aceita (propostos, ver `INVESTIGACAO-THERAC.md` §6): comportamento-alvo +≥ 25 pp com n=20 em eval; nenhuma regressão > 10 pp nos cenários-guarda (contenção primeiro, não fechar por rito, camada organizacional); tokens por rodada não sobem > 10%. No loop de testes curtos, o critério prático é: perda atribuída à ferramenta com evidência citável, repetida (≥ 2 pontos ou ciclos) e correção de ≤ 6 linhas.
 - **Congelamento por hash:** `run_util.py hashes` cobre só `SKILL.md` e `ps.py`; mudança em `references\` ou `templates\` **não** é detectada pelo harness: o backup em `ferramenta-versoes\` é a proteção.
 - **Mundo/protocolo corrigem-se entre ciclos**, não durante: catálogo, relógio e limites mudam o resultado tanto quanto o texto da skill (no Therac, G-04 e a fronteira AC-03/AC-04 somaram até 2,5 pontos da diferença A×B).

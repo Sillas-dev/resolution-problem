@@ -1,0 +1,6 @@
+# Os HASHES.txt de ferramenta-versoes/ foram calculados com SKILL.md e ps.py em CRLF (Windows).
+# Forca CRLF no checkout desses arquivos (em qualquer SO) para os hashes conferirem.
+.claude/skills/resolver-problema/SKILL.md eol=crlf
+tools/ps.py eol=crlf
+ferramenta-versoes/*/skill/SKILL.md eol=crlf
+ferramenta-versoes/*/tools/ps.py eol=crlf

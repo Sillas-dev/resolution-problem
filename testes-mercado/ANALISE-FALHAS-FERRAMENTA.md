@@ -65,7 +65,7 @@ Observado por `ps.py wiki` e pelos simuladores: quase tudo que sustentou os caso
 | `python -m unittest discover -s tests` | 28 testes, **1 falha** | 53 testes, **1 falha (a mesma)** |
 | `python tools/ps.py doctor` | tudo `[OK]` | tudo `[OK]` (agora exige `00-contencao-incidente.md`) |
 
-- **A falha restante é pré-existente e ambiental:** `test_exemplos_nao_poluem_indice_real` exige `sessoes/` vazia, mas há uma sessão residual de outra simulação (`sessoes/2026-11-02_001_aceleracao-subita-nao-comandada-e-freio-sem-efeito.md` + pasta `..._experimentos`). Não foi apagada (não é desta rodada). Ao movê-la, a suíte fecha 53/53. Isso é justamente o que `--dir` passa a evitar.
+- **A falha restante é pré-existente e ambiental:** `test_exemplos_nao_poluem_indice_real` exige `sessoes/` vazia, mas há uma sessão residual de outra simulação (arquivo pessoal em `sessoes/`, hoje fora do git). Não foi apagada (não é desta rodada). Ao movê-la, a suíte fecha 53/53. Isso é justamente o que `--dir` passa a evitar.
 - **+25 testes novos:** 14 de regras do `check`, 2 de `--dir`/env, slug, domínio composto, modo/contenção, 2 de TRIZ, e verificações estruturais (referências, templates, `doctor`, exemplos).
 - **Exemplos preservados:** `exemplos/*/sessao.md` continuam legíveis pelo `check` (sem erro); geram avisos novos esperados (causa sem camadas, itens não explicados, causa sem `[fato]`). Nenhum arquivo de `exemplos/` foi editado.
 - **Sessão residual real:** `ps.py check 2026-11-02-001` roda sem erro sobre a sessão antiga (formato pré-mudança), apontando só avisos legítimos.

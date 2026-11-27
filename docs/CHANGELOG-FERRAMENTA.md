@@ -11,7 +11,7 @@ Uma entrada por versão: **o que mudou · efeito esperado · como medir · statu
 | **F4** ciclo 1 | `ce68e9109e33f69b57c28da6b9c180357b5a8fe23ece78be8cf241b5c3985265` | `8962b3e85e7c618a10d1611ffa4b77ff5f36f04d9a0a074abae3d6186b6dd37b` (= F3) | 76 (`test_ps.py`) + 15 (`test_loop_util.py`) |
 | **F5** ciclo 3 | `08e190c2b4fb4c224df6cce00a90d4e3b0ce226f1edf020a5932fe4133d9e577` | `8962b3e8…` (= F3) | 77 + 15 |
 | **F6** Fase 2 | `ff90cf5c7d9fd97dfc4335cc1a4fa10a49928ba87c6eda00e969bd5e7ed00c8b` | `8962b3e85e7c618a10d1611ffa4b77ff5f36f04d9a0a074abae3d6186b6dd37b` (= F3) | 78 + 15 = 93 (1 falha ambiental); `melhoria\tests\test_fase2.py`: 31 |
-| **F7** ciclo 8 (**vigente**) | `449529bb3c0b54007d3c2b5d7ff079d223001007e2768569ee3f8112cc187d33` | `8962b3e85e7c618a10d1611ffa4b77ff5f36f04d9a0a074abae3d6186b6dd37b` (= F3) | 79 + 15 = 94 (1 falha ambiental); `melhoria\tests\test_fase2.py`: 31 |
+| **F7** ciclo 8 (**vigente**) | `449529bb3c0b54007d3c2b5d7ff079d223001007e2768569ee3f8112cc187d33` | `8962b3e85e7c618a10d1611ffa4b77ff5f36f04d9a0a074abae3d6186b6dd37b` (= F3) | 79 + 15 = 94 (OK em clone limpo; 1 falha só com sessões reais locais); `melhoria\tests\test_fase2.py`: 31 |
 
 ## F0 → F1 (rodada 1, 2026-11-02)
 - **O que mudou:** contenção ≠ solução e modo incidente (`modo`, `contencao`); comparação estruturada (o que mudou, é × não é, variáveis confundidas); barreiras/“por que escapou?”/bisseção; plano de coleta; checklist sociotécnico; alerta de hipótese única; Fase 5 para eventos raros; Fase 2 retroativa; `check` ampliado, `--dir`/`PS_SESSOES_DIR`, `triz`, `dominio_cynefin` composto.

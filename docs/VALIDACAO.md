@@ -283,7 +283,7 @@ Plano vigente, fases e critérios de saída: **`docs\ROADMAP.md`** (foco em enge
 - **Limites:** `RMAX=8`, `PMAX=5`, `RMIN=5` em `run_util.py:63-65`, mais "8 rodadas" nos prompts de engenheiro A/B/C e do Mundo (edição manual; o lote 01 usou 12/6). Use os mesmos limites em todos os pares que forem comparados.
 - **Avaliador cego:** ninguém lê `_cego\_mapa` antes de a avaliação estar gravada; só o `consolidar.py`.
 - **Catálogo e `acesso-decisoes.md` não se editam durante o lote;** mudar briefing/gabarito/oráculo exige revalidar sentinelas e catálogo.
-- **A sessão residual em `sessoes\` não deve ser tocada;** as runs usam `--dir` (A) ou a cópia da ferramenta F0 (C) dentro do alias.
+- **Sessões reais em `sessoes\` não devem ser tocadas (ficam fora do git);** as runs usam `--dir` (A) ou a cópia da ferramenta F0 (C) dentro do alias.
 - Console PowerShell: `[Console]::OutputEncoding=[Text.UTF8Encoding]::new()`; agentes gravam com Write/Edit (heredoc quebra no Windows).
 - Mundo escreve `respostas.md` por último; só reaja ao `estado` após a notificação de término do agente.
 
