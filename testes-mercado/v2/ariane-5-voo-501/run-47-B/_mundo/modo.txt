@@ -1,0 +1,3 @@
+curto
+fase2=sim
+cego_sessao=nao

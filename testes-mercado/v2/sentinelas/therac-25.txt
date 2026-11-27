@@ -1,0 +1,30 @@
+# Sentinelas - therac-25. Fonte: gabarito.md + meta-avaliador.md.
+# Formato e etiquetas: ver cabecalho de ferramentas\auditar_sentinelas.py.
+@identidade
+therac | therac-25 | therac-20 | therac-6
+aecl
+tyler | east texas
+kennestone
+hamilton
+yakima
+marietta
+leveson
+crpb
+fda
+@mecanismo
+sobredose | overdose | re:dose (excessiva|massiva)
+saturacao | saturad* | saturam
+re:camara(s)? de ionizacao
+turntable | mesa giratoria | carrossel
+re:(intertravamento|interlock|protecao) (de|em) hardware
+dose input 2
+re:modo (de )?raios.?x
+re:(entrada|edicao|digitacao|ritmo) (muito )?rapid
+@analitico
+race condition | condicao de corrida
+re:contador de 8 bits | class3 | overflow
+tphase | meos | ptime
+bug do cursor
+re:um (unico )?programador | assembly
+re:fault tree | arvore de falhas
+re:sem teste unitario | re:sem testes unitarios

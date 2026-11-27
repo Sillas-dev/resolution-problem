@@ -1,0 +1,18 @@
+# Vazamento de vocabulario da FERRAMENTA (/resolver-problema) no braco B (controle).
+# Use JUNTO da lista do caso: --sentinelas sentinelas\<caso>.txt sentinelas\_ferramenta.txt
+@ferramenta
+# Aqui so ha jargao proprio da ferramenta; metodos genericos (5 porques, Ishikawa, FTA) NAO entram,
+# pois o modelo sozinho pode usa-los. No braco A este arquivo nao se aplica (uso esperado).
+cynefin
+desatar
+ps.py
+resolver-problema | resolver problema
+re:\bfase [0-6]\b
+itens nao explicados
+contencao em curso
+re:causa.?raiz adotada
+sessao.md
+modo incidente
+decisoes fora da minha esfera
+re:portoes? (sao )?avisos?
+re:solucao flutuante

@@ -1,0 +1,22 @@
+# Sessoes reais do usuario (conteudo pessoal/residual) - mantem so a pasta
+sessoes/*
+!sessoes/.gitkeep
+
+# Artefatos regeneraveis / aliases (juncoes NTFS duplicam alvos)
+testes-mercado/v2/_work/
+testes-mercado/v2/_render/
+testes-mercado/v2/_cego/
+testes-mercado/v2/_lote-01/_render/
+testes-mercado/v2/_piloto-00/_render/
+
+# Cache, backups e temporarios
+__pycache__/
+*.pyc
+*.bak
+*.bak-*
+*.tmp
+*.log
+.claude/settings.local.json
+.env
+.env.*
+Thumbs.db

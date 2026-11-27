@@ -1,0 +1,9 @@
+ANTES (SHA256):
+45c6ae91edfd61091ec719c85ef71ad58f0787c1b32ccac7d599494d034e6e0a *.claude/skills/resolver-problema/SKILL.md
+321bca5ab8d3de9ca300f66c0ee2ebf52dd5a2398fce74060b4b00c9ac6d4476 *tools/ps.py
+
+DEPOIS (SHA256):
+d4f16eb77c054045e4c836561048150add9c537bf974043036d55d8061848215  .claude/skills/resolver-problema/SKILL.md
+ff611005b18724165445b4a6dbdb4979a7068f62be471a1a1a947aff51684a71  tools/ps.py
+
+Suite: antes 53 testes, 1 falha (sessao residual em sessoes/); depois 71 testes, 1 falha (a mesma).

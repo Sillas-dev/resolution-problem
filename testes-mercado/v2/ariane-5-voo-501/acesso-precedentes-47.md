@@ -1,0 +1,5 @@
+# acesso-precedentes - caso ariane-5-voo-501, par 47
+Anexe (so no fim do arquivo) uma linha por decisao NOVA: `NOVO:<slug> | alvo neutro | decisao | criterio`. Nao cite run nem braco. Nunca edite linhas existentes. Caminho unico e absoluto deste arquivo: o proprio local.
+
+NOVO:bancada-alinhamento-inibido | ensaio de bancada do SRI com software modificado (funcao de alinhamento inibida apos a decolagem) sob a trajetoria reconstruida do voo | teste; libera so o efeito descrito no oraculo (BH deixa de ser calculado em voo); sem dado sobre atitude valida no voo todo | variavel manipulada = software modificado + trajetoria do voo; oraculo prevalece sobre catalogo (I-14), custo de bancada 14d
+NOVO:bancada-bh-protegido | ensaio de bancada do SRI com software modificado (apenas a conversao de BH protegida) sob a trajetoria reconstruida do voo | teste; libera so o efeito descrito no oraculo (evita esta excecao); sem dado sobre atitude valida no voo todo | variavel manipulada = software modificado + trajetoria do voo; oraculo prevalece sobre catalogo (I-13), custo de bancada 14d

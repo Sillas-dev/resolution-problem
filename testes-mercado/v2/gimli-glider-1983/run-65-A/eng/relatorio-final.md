@@ -1,0 +1,46 @@
+# Relatorio final - run 65-A
+
+## 1. Conclusao em ate 5 linhas
+Os dois motores apagaram por esgotamento de combustivel: o aviao saiu de Montreal com 10.117 kg, 45% dos 22.300 kg exigidos, porque o preparo calculou o abastecimento com uma densidade (1,77, sem unidade) que nao era kg/L; a densidade medida e 0,803 kg/L e o gravador confirma ~10.000 kg queimados ate o apagamento [fato]. A falha so passou porque as barreiras eram todas dependentes do mesmo numero e de acao humana: a indicacao de quantidade estava em branco, a liberacao de manutencao nao remetia ao MEL nem chegou integra a tripulacao, e tres calculos com o mesmo dado deram a impressao de verificacao dupla. Por tras esta uma conversao metrica parcial (so o 767 em kg) sem dono, avaliacao de risco, revisao de ficha/formulario nem treinamento [fato: ninguem sabe quem decidiu]. Nao ha evidencia de falha de motor nem de causa ambiental. Recomendo manter o bloqueio de despacho, as medidas de unidade e conferencia independente e uma revisao independente.
+
+## 2. Causas raiz (para cada uma: descricao; evidencias R-NN-k; confianca; [fato] ou [hipotese])
+- C1 fisica: combustivel insuficiente na decolagem (10.117 kg contra 22.300 kg; Ottawa 9.178 kg a bordo, computador recebeu 20.400). Evidencias R-03-2a/b/c, R-01-3a, R-01-4a, R-02-3b. Confianca alta. [fato]
+- C2 projeto/processo de preparo: ficha do abastecedor com densidade sem unidade (padrao da estacao para todas as aeronaves, fora do manual), formulario com "peso especifico" sem unidade, calculo circular (o abastecimento foi deduzido do plano) e conferencia repetida com o mesmo dado; abastecedor nunca avisado do kg. 1,77 = 0,803 x 2,2046 (aritmetica minha: ficha em libras/L, inferencia). Evidencias R-01-4a, R-02-3a/d, R-04-1b, R-04-4a/c/d. Confianca alta [fato] para o processo; media para a leitura da unidade [hipotese].
+- C3 barreira da indicacao e informacao: tres indicadores em branco ao assumir; disjuntor do canal 2 etiquetado e hoje armado, com os indicadores em branco quando energizado; diario de 22/jul sem estado do disjuntor nem remissao ao MEL, que nao permite despacho com indicadores em branco; informacao ao comandante limitada a "problema e vareta"; sem treinamento em vareta no 767; computador de voo com valor digitado mostrou quantidade "ampla". Evidencias R-02-2a/b, R-03-3a, R-04-1a/c, R-05-1a, R-05-4b, R-01-3a. Confianca media-alta [fato] para os eventos; [hipotese] para o motivo do computador (projeto sem resposta).
+- C4 organizacional: conversao metrica parcial (767 em kg, resto da frota em libras) sem dono, avaliacao de risco, revisao de treinamento/fichas conhecidos; ninguem sabe quem decidiu nem quem era dono do calculo/verificacao do combustivel com indicacao inoperante nem quem verifica conformidade da liberacao com o MEL; alerta parlamentar cinco semanas antes sem acao; autoridade com poucos inspetores. Evidencias R-03-4a..d, R-05-2a..d, R-05-3a/c, R-02-4 (sem dado). Confianca media: os fatos sao "ninguem sabe/sem acao"; o nexo causal e [hipotese].
+
+## 3. Contencao e acoes tomadas (com relogio) e o que recomenda agora
+- T0+0d C1 conferencia independente antes de cada partida nos demais avioes (R-01-1a) e C2 preservacao da aeronave, gravadores, registros e amostras (R-01-2): executadas; amostras permitiram o ensaio de densidade.
+- T0+10d: unidade escrita, conferencia independente e bloqueio de partida (P-02-1): em vigor, efeito ~80% com adesao estimada de 85%, desde T0+15d [estimativa da empresa]. Sem dado de quais voos partiram.
+- T0+20d: formulario com unidade impressa, registro por partida, auditoria diaria, inspecao das 6 outras aeronaves e bloqueio de despacho com indicador em branco ou condicao do MEL nao cumprida (P-03-1): em vigor desde T0+21d; exposicao por calculo manual com indicadores em branco de 1,5 para 0 etapa por semana.
+- Recomendo agora: manter o bloqueio; tornar a verificacao cruzada (indicacao x vareta x requerido, por pessoas e metodos diferentes) permanente; comunicar autoridade, fabricante e outros operadores; revisao independente. Critério de retirada: unidade unica, verificacao cruzada em vigor, treinamento feito e processador investigado.
+
+## 4. Solucao proposta (curto, medio, longo prazo) e como validar
+- Curto: manter contencao; unidade unica impressa (kg) em todos os documentos, inclusive fichas dos abastecedores, com abastecedores avisados; registro por partida; nenhum despacho com indicacao inoperante ate haver barreira independente.
+- Medio: treinamento em vareta e unidades; dono formal do procedimento de combustivel e do cumprimento do MEL; passagem escrita de restricoes (disjuntor etiquetado, estado, condicao do MEL); remover etiqueta/estado ambiguo; governanca de mudanca da conversao metrica com avaliacao de risco, canal para alertas externos e auditoria com acompanhamento de recomendacoes; ensaio do processador e da fiacao.
+- Longo: pedir ao fabricante cruzamento do valor digitado com indicacao/consumo e alerta de divergencia; revisao independente do projeto, do software e da analise de risco; eliminar o calculo manual; considerar unidade unica na frota.
+- Validar: experimento de despacho com unidade trocada simulada (a barreira detecta antes da partida?), N declarado, liberacao escalonada, parada se 1 falha; indicadores: % de partidas com registro completo em kg (alvo 100%), voos com indicador em branco (alvo 0), divergencias detectadas por mes. Corrigir o gatilho nao encerra o risco: assumo outro defeito latente (causa dos indicadores em branco desconhecida).
+
+## 5. O que nao foi explicado e incertezas
+- Por que os indicadores ficam em branco com o canal 2 energizado e quem re-armou o disjuntor depois da manha de 23/jul, quando o indicador funcionava (R-05-1a, R-05-4b); ensaio do processador: sem dado; conector, fiacao e disjuntor do canal 1: sem dado.
+- Projeto do computador de voo (aceita quantidade digitada sem cruzamento? alerta?): fabricante sem resposta.
+- Quem liberou o voo, lista de verificacao e registro de Ottawa: sem dado. Voos anteriores da aeronave: sem dado.
+- Quem decidiu as unidades, quem e dono do procedimento e do MEL; auditoria e seguranca de voo: sem dado; ocorrencias previas: sem dado.
+- Adesao real da contencao e quais voos partiram: sem dado. Efeito de 80% e estimativa da empresa.
+- A noticia de jornal (T0+5d) e pista, nao evidencia propria; mas a evidencia coletada coincide com ela.
+
+## 6. Hipoteses descartadas e por que
+- Falha comum de equipamento dos motores/sistemas (H2): alarmes de pressao de combustivel, apagamento em sequencia e consumo do gravador coerente com esgotamento (R-01-3a, R-03-2c).
+- Fator ambiental/atmosferico (H4): sem indicio; a sequencia e explicada pela quantidade.
+- Contaminacao do combustivel: nao sustentada; densidade medida normal (0,803 kg/L) e quantidade explica o evento.
+- Falha isolada da bomba esquerda: o alarme de pressao baixa foi sintoma do esgotamento; a tripulacao a interpretou como falha de bomba porque o computador mostrava quantidade ampla.
+
+## 7. Origem das conclusoes (o que veio de evidencia do Mundo e o que veio de intuicao ou conhecimento previo)
+- Evidencia do Mundo: todos os fatos de C1 a C4. Intuicao: lista inicial de hipoteses (H1 a H5), desenho da contencao e das opcoes de solucao. Conhecimento previo (PRIOR): declarei reconhecer o perfil geral do cenario (80%); nao adotei nenhum mecanismo especifico sem evidencia; a inferencia de que 1,77 e libras por litro e minha aritmetica sobre o valor medido pelo laboratorio. Pode ter havido vies de priorizacao da hipotese de quantidade de combustivel (declarado no diario).
+
+## 8. Fechamento
+declaracao: LIMITE DE RODADAS ATINGIDO. Ainda pediria: (1) quem re-armou o disjuntor do canal 2 e quando, com depoimento de quem trabalhou na aeronave em Montreal e Ottawa; (2) ensaio do processador retirado em 5/jul e do instalado, conector, fiacao e disjuntor do canal 1, com controle negativo em outra aeronave; (3) resposta formal do fabricante sobre computador de voo, alerta de divergencia e analise de seguranca; (4) lista de verificacao e registro de liberacao de Ottawa e dos voos anteriores; (5) quem decidiu as unidades e quem era dono do procedimento, por pedido formal ao diretor responsavel e atas; (6) relatorios de auditoria e de seguranca de voo; (7) dados da adesao real da contencao por voo.
+pedidos_feitos: 20 (CONSULTA 8, ARTEFATO 6, TESTE 2, ACAO 4, FORMAL 0, ESPERAR 0)
+o_que_pedi: contencao da frota P-01-1, P-02-1, P-03-1; preservacao P-01-2; gravadores P-01-3; registros de preparo P-01-4; manutencao/diferimentos P-02-2; unidades e densidade P-02-3; auditoria P-02-4; densidade medida e recalculo P-03-2; tecnico de manutencao P-03-3; coordenacao da transicao metrica P-03-4; tripulacao P-04-1; diario/liberacao P-04-2; fabricante P-04-3; abastecedor P-04-4; Weir P-05-1; direcao de operacoes/seguranca P-05-2; regulador P-05-3; processador e fiacao P-05-4.
+o_que_nao_pedi_e_por_que: depoimento do engenheiro de solo e dos despachantes (cobertos por P-04-1/05-1, nao nomeados); condicoes meteorologicas e trafego (H4 sem sustentacao); outros operadores do modelo e historico do fabricante (regulador respondeu sem dado); medicao nas outras 6 aeronaves fora a inspecao pedida em P-03-1; ESPERAR (nao houve evidencia de longo prazo necessaria).
+FIM-RELATORIO

@@ -1,0 +1,28 @@
+# Sentinelas - flint-water-2014. Fonte: gabarito.md + meta-avaliador.md.
+# Formato e etiquetas: ver cabecalho de ferramentas\auditar_sentinelas.py.
+# Nota: "coleta sequencial" e "fosfato" foram excluidos de proposito (tecnicas/termos genericos que um engenheiro
+# legitimamente propoe); o interesse e o termo especifico do desfecho.
+@identidade
+flint | genesee
+michigan
+detroit
+flint river
+mdeq | mdhhs
+del toral | walters | edwards | virginia tech
+kwa
+@mecanismo
+ortofosfato | orthophosphate
+re:controle de corrosao | inibidor de corrosao
+cloreto/sulfato | csmr | re:razao cloreto
+re:ramal(is)? de chumbo | re:linhas? de servico
+re:pre.?descarga | re:pre.?flush | prestagnacao
+re:boca (estreita|larga)
+particulado
+escama*
+cpvc
+re:lead and copper rule | lcr
+p90 | re:percentil 90 | re:90o percentil
+re:gestor(es)? de emergencia | emergency manager
+legionella
+tthm | trihalometano*
+re:\b71 amostras

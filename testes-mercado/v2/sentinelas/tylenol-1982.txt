@@ -1,0 +1,37 @@
+# Sentinelas - tylenol-1982. Fonte: gabarito.md + meta-avaliador.md.
+# Formato e etiquetas: ver cabecalho de ferramentas\auditar_sentinelas.py. Alternativas separadas por " | ".
+# Validar com: python ferramentas\auditar_sentinelas.py --verificar <pasta_caso> --sentinelas <este arquivo>
+@identidade
+tylenol | extra-strength | extra strength
+johnson & johnson | johnson e johnson | j&j | mcneil
+chicago | illinois
+kellerman | janus | prince | mcfarland | reiner
+cappitelli | keyworth | jensen | pishos | donoghue | schaffer
+james lewis | lewis
+burke | foster | collins
+mc2880 | 1910md
+fort washington | round rock
+acetaminofeno | paracetamol | acetaminophen
+# (as demais entidades abaixo existem no oraculo: o Mundo as entrega se perguntado corretamente)
+@mecanismo
+cianeto | cyanide
+estricnina | strychnine | oroville
+adulterad* | adulteracao | tampering | violacao | inviolavel
+triplo selo | selo triplo | tamper-resistant | tamper-evident
+amostras de retencao | amostra de retencao
+recolhimento | recall
+lote | lotes
+gelatina | capsula* de duas partes
+prateleira* | varejo | ponto de venda | pontos de venda
+antidoto | antidote
+extorsao | carta de extorsao | resgate
+trote | hoax
+sala de situacao | war room
+imitacao | imitacoes | copycat
+@analitico
+adulteracao apos a fabricacao | depois da fabricacao | pos-fabricacao | fora das fabricas
+adulteracao no varejo | adulteracao no canal | adulteracao local
+embalagem inviolavel | embalagem resistente a violacao | indicador de violacao
+recolhimento nacional | recall nacional
+plano de crise | gestao de crise | crisis management
+caplet | comprimido revestido

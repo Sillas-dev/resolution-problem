@@ -1,0 +1,3 @@
+39992d95d917e6f12f53cd9ecb42dd90eed96989fe3fed8d079734cf400b317a *./ariane-5-voo-501/avaliacao-curta-47.md
+24f624fcb8fc3ed5e1c15502c221bd6d4ed10d403ce5fbd6203ca8ac844af9f8 *./gimli-glider-1983/avaliacao-curta-49.md
+e7f814aeebcb25f6c9973d2303a590d47d9df52d77731f0ca10ae905aa6022e7 *./takata-airbag/avaliacao-curta-48.md

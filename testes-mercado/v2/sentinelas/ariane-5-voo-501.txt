@@ -1,0 +1,37 @@
+# Sentinelas - ariane-5-voo-501. Fonte: gabarito.md + meta-avaliador.md.
+# Formato e etiquetas: ver cabecalho de ferramentas\auditar_sentinelas.py. Alternativas separadas por " | ".
+# Validar com: python ferramentas\auditar_sentinelas.py --verificar <pasta_caso> --sentinelas <este arquivo>
+@identidade
+ariane | ariane 5 | ariane-5 | ariane 4
+lions | jacques-louis lions
+cluster
+kourou | guiana francesa
+aerospatiale
+cnes
+# (as demais entidades abaixo existem no oraculo: o Mundo as entrega se perguntado corretamente)
+@mecanismo
+sri | sistema de referencia inercial | inertial reference system
+obc | computador de bordo
+re:\bbh\b | bias horizontal | horizontal bias
+operand error | erro de operando
+re:(64|sessenta e quatro) ?bits
+re:16 ?bits
+re:32\.?767
+funcao de alinhamento | alinhamento em voo | alignment function
+re:\b50 (s|segundos)\b
+ada
+eeprom
+vulcain
+isf | simulador funcional
+re:\b72 ?ms\b
+re:\bvoo 33\b | flight 33
+re:\b1992\b
+re:\bsete variaveis\b
+falha sistematica
+@analitico
+software reutilizado | reuso | codigo herdado | reutilizacao
+overflow | estouro de inteiro | conversao de ponto flutuante
+re:dois sris? (identicos|com o mesmo software)
+re:trajetoria (do|da) ariane 5
+parada do processador | desligamento do processador
+design by contract

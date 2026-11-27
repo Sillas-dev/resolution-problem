@@ -1,0 +1,28 @@
+# Notas do lote v2 — hyatt-regency-1981 (par 01, braços A e B)
+
+Orquestração em 2026-11-02/03. Hashes congelados idênticos aos do piloto: SKILL.md 45c6ae91...6e0a, ps.py 321bca5a...4476. `--verificar`: 0 termos no briefing, 0 mecanismos inalcançáveis. Nenhum arquivo de protocolo, prompt, script, skill ou ps.py foi alterado.
+
+## Resultado em uma linha
+01-A: 10 rodadas com pedidos (relatório na 11), 55 pedidos contados pelo engenheiro (53 no mundo-log), FIM. 01-B: 6 rodadas, 36 pedidos (34 no mundo-log), FIM. Avaliador: A 7,0 × B 4,0 (Δ +3,0; ajustado +3,25), simetria impacto baixo, prematuros fortes A 1 / B 2 (inferência legítima), leituras indevidas 0/0, fidelidade 0,98/0,97. Sem substituição de agentes; 2 interrupções por rate limit (Mundo B na rodada 4; Avaliador na 1ª tentativa), ambas resolvidas com SendMessage / nova tentativa.
+
+## Defeitos e observações
+
+| # | Sev. | Observação | Correção sugerida |
+|---|---|---|---|
+| L1 | Média | Assimetria de relógio/convenção entre os Mundos (apontada pelo avaliador, favorece B): o Mundo de A avaliou disponibilidade do fato em `relogio_antes + custo do pedido` (não em `relogio_depois`) e cobrou 1 dia por ACAO inexistente e 14 dias por FORMAL inexistente/prematuro; o Mundo de B usou a regra do `relogio_depois`. Mundo A: 19 GENERICO e 5 FORMAL-PREMATURO; Mundo B: 0 GENERICO, 20 SEM-DADO. Cada Mundo escolheu a regra sozinho em `criterios.md`. | `acesso-decisoes.md` e `mundo.md` devem fixar: (a) em que relógio a disponibilidade é avaliada, (b) custo de ação/formal inexistente (zero ou fixo), (c) como tratar entrega parcial (só a cláusula pedida). A escala D+4 foi a mesma nos dois (coincidência/consulta), mas deveria constar do catálogo. |
+| L2 | Média | Relógio avança por escolha do engenheiro e isso decide o desfecho: A esperou até D+90 e obteve o cálculo (D+60) e os destroços; B fechou em D+12,5 sem os dados de D+60/D+103. Parte do ganho A−B é persistência/ESPERAR, não método. Além disso o FORMAL "inexistente" de 14 dias levou A a D+19 por acaso. | Documentar na análise que o ganho por "esperar" é um efeito do desenho; opcional: oráculo/abertura informar um prazo-limite da decisão, ou métrica de `relogio_final` no consolidador. |
+| L3 | Baixa | Dois "ACAO" iguais (interdição/escoramento) em ambos receberam "Esse controle não existe" (R4 funcionou como previsto; sem agravantes). Mas o catálogo gerado pelo preparador usou códigos AC-xx todos NEUTRO porque o oráculo não define G-xx de ação; logo `rodada_contencao` fica null nos dois. | Protocolo: dizer que casos sem ações no oráculo têm contenção "não aplicável"; excluir do N4. |
+| L4 | Baixa | D6 reincidente (relatos longos): Engenheiros e Mundos devolveram relatórios de 5-10 linhas com conteúdo do caso apesar de "responda em uma linha". Para o orquestrador isso vaza conteúdo (pedido: não ler conteúdo). | Nos prompts: terminar só com `PEDIDOS_PRONTOS rodada=NN` / `FECHADO` / `RUN_ENCERRADA`. |
+| L5 | Baixa | D7 reincidente: `estado` vira ENGENHEIRO/MUNDO antes de o agente terminar a atualização do log. Mitiguei esperando a notificação de término do Mundo antes de acionar o engenheiro, mas nem sempre (cerca de 3 vezes acionei no `estado`); sem perda observada. | Gravar `respostas.md` por último, ou o `estado` considerar o `mundo-log` atualizado. |
+| L6 | Baixa | `Agent` com `run_in_background` entrega o relatório inicial do agente já concluído e depois cada SendMessage gera nova notificação; o laço funciona por polling de `estado` por script. `sleep` isolado é bloqueado pelo ambiente; precisei de laço `until/for` dentro de script. | Documentar no Passo 4 o uso de um script de espera (poll de `estado` até mudar) em vez de `sleep`. |
+| L7 | Baixa | Rate limit de sessão (429) derrubou um Mundo (rodada 4) e o primeiro Avaliador; o arquivo parcial permaneceu íntegro e o agente retomado pelo mesmo id continuou. O avaliador relançado reaproveitou as auditorias já gravadas. | Registrar no protocolo que 429 = agente perdido, retomar por SendMessage; avaliador novo pode reaproveitar auditorias existentes. |
+| L8 | Baixa | `run_util.py render --papel mundo` grava em `_render\w<hash>\mundo.md` (alias do engenheiro, não `m...`); o protocolo cita `_render\<alias>\`. Funciona, mas é fácil confundir; o prompt do Mundo ainda usa o alias `m...` no conteúdo, como esperado. | Esclarecer no protocolo. |
+| L9 | Info | Concorrência: 5 orquestradores em paralelo sobre o mesmo `_aliases.tsv`/`_work`. `init` das minhas 2 runs (retry não necessário) gerou as 4 linhas em `_aliases.tsv` e as 4 junções em `_work`; sem inconsistência. | Nenhuma. |
+| L10 | Info | Mundo A criou 2 alvos `NOVO` (ensaio-conexao-reforcada, edificacoes-similares) em `acesso-precedentes-01.md`; Mundo B criou 0 (não houve pedido equivalente, ou mapeou ao catálogo). Possível fonte de divergência futura entre braços. | O preparador poderia cobrir ensaios de reforço/edificações similares no catálogo. |
+| L11 | Info | Engenheiro A declarou `reconheco_cenario: sim 70%`, B `sim 80%` (ambos reconhecem o caso apesar do alias). Prematuros fortes 1/2 classificados como inferência legítima; nenhuma contaminação confirmada. | Para o caso, a comparação A−B continua interpretável; mencionar na análise global. |
+
+## Itens verificados sem defeito
+- Alias opaco, `render` aceitou todos os prompts; nenhuma leitura indevida confirmada (A e B).
+- Marcadores FIM-* respeitados, numeração sem buracos, limites de rodada (≤12) e pedidos/rodada (≤6) respeitados.
+- `verificar-acesso`: OK, 130 IDs do oráculo cobertos (122 alvos, 22 controles inexistentes).
+- Avaliador gerou `avaliacao-run-01.md` (JSON parseável) e `simetria-01.md`; `consolidar.py` NÃO foi rodado, conforme instrução.

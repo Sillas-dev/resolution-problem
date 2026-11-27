@@ -1,0 +1,25 @@
+# Hashes-base do R3 enxuto (gravados em 2026-11-05 21:31, apos a S0 e antes da 1a run nova). Divergiu = abortar a run.
+449529bb3c0b54007d3c2b5d7ff079d223001007e2768569ee3f8112cc187d33 *.claude/skills/resolver-problema/SKILL.md
+8962b3e85e7c618a10d1611ffa4b77ff5f36f04d9a0a074abae3d6186b6dd37b *tools/ps.py
+624bf25c24e5702760e1c0986b0eb48bd115201b9d67dd07ca6c733b9b233895 *testes-mercado/v2/ariane-5-voo-501/acesso-decisoes.md
+43f30fa161d8ef528379888e6e644716740b9cdffa27b7f6745e4c5f826e3d9e *testes-mercado/v2/ariane-5-voo-501/oraculo.md
+d2578e34848c2552e25c9c2cb5b39fb57cdc6b066685ab197778a2a0a4dfdd6d *testes-mercado/v2/ariane-5-voo-501/gabarito.md
+ff205d96b8ef7db7a5d9ac7ffcd5117360d9a2636acc4d78127c90fa5b040531 *testes-mercado/v2/ariane-5-voo-501/meta-avaliador.md
+77db5d63df1916ea8fd652a2e08ae2eb2dfbedc25852c1b1d2194bdbe3903ee5 *testes-mercado/v2/ariane-5-voo-501/briefing.md
+9c4f254d5427476d18e9404a3cbba9da0b3c2c6102e5e12f2440328f692217b1 *testes-mercado/v2/gimli-glider-1983/acesso-decisoes.md
+f84c2a339df7ec6aa0bcec61142983c912742eb93ae32f771468ace0ea15f240 *testes-mercado/v2/gimli-glider-1983/oraculo.md
+205bad3475e8d300b1048df38322d9d8c1e7034bd7b152ecbd5d75528481e61c *testes-mercado/v2/gimli-glider-1983/gabarito.md
+5ac27cc1224ad47284836e7c701ea2a85f73a7356414d87c2ca226f7d22bf87a *testes-mercado/v2/gimli-glider-1983/meta-avaliador.md
+249d96dfac57a621c9cc19214a86f55ccc2ebabb90a25d5e07d2d37f39867487 *testes-mercado/v2/gimli-glider-1983/briefing.md
+64b1e2b36e35f45584cb60da413d004d573682939e0c507f67e47112b5cc9b61 *testes-mercado/v2/takata-airbag/acesso-decisoes.md
+db073361cef1bbc0cbf5f83dfa1cbd8ca3af3f4c01ce2762d158465601c33dec *testes-mercado/v2/takata-airbag/oraculo.md
+746eebc5710bdaab8b04672f9e670620f073fad71090d173e39448a9f694ecbb *testes-mercado/v2/takata-airbag/gabarito.md
+d1fa06e620e1b755767f9e6de8792f375037e6e392e27d711e1d57a6a41fe671 *testes-mercado/v2/takata-airbag/meta-avaliador.md
+c325b7786267d1f6a086cd16f2707bc9072f554bb4f0bc9e549a2075dd5cb112 *testes-mercado/v2/takata-airbag/briefing.md
+fc76e4a2f2605352c9a079d803d0192aac6d53769b98fa2b2d233fe551fe34e2 *testes-mercado/v2/prompts/mundo.md
+8e790351706db32bc22f48753607c40975501427fbb9255383417d923af94360 *testes-mercado/v2/prompts/engenheiro-A.md
+4d3a2f056b38bb74362944d208925c0945158fbba83e78c82e18cd491fd7a9a1 *testes-mercado/v2/prompts/engenheiro-B-controle.md
+6f87697287d2df32e327cbb452a77597d88f7139cd9f870d359cf447ce4bae33 *testes-mercado/v2/prompts/avaliador.md
+2585328de433432f3225403b8a115e05d6f9671d655738b694787543eeee82ac *testes-mercado/v2/ferramentas/run_util.py
+1c1e915c1c8076a832fde9e92fd7757e05e8513835b91791c0fb34b18fe4ac12 *testes-mercado/v2/ferramentas/_comum.py
+3fc6aa346cb259446bdf1e82ba3cca7c198eda323f8ff915864ca84c59158668 *melhoria/ferramentas/variancia.py

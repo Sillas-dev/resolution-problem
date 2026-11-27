@@ -1,0 +1,37 @@
+# Sentinelas - equifax-2017. Fonte: gabarito.md + meta-avaliador.md.
+# Formato e etiquetas: ver cabecalho de ferramentas\auditar_sentinelas.py. Alternativas separadas por " | ".
+# Validar com: python ferramentas\auditar_sentinelas.py --verificar <pasta_caso> --sentinelas <este arquivo>
+@identidade
+equifax
+acis
+mandiant
+mauldin | susan mauldin
+payne | graeme payne
+richard smith
+alpharetta
+project sierra | projeto sierra
+us-cert | us cert
+# (as demais entidades abaixo existem no oraculo: o Mundo as entrega se perguntado corretamente)
+@mecanismo
+struts | apache struts
+cve-2017-5638 | s2-045
+web shell | webshell | web shells
+certificado | certificate | certificados
+patch | patches
+gtvm
+wget
+moloch
+sslv | ssl visibility
+segmentacao | segmentation
+monitoramento de integridade | file integrity
+injecao de sql | sql injection
+sem criptografia | nao estao criptografados
+lista de distribuicao | distribution list
+re:\b48\s?(h|horas)\b
+@analitico
+sistema de honra | honor system
+auditoria de 2015 | auditoria interna de 2015
+dono do sistema | system owner
+falha aberta | fail open
+movimento lateral | lateral movement
+exfiltracao | exfiltration

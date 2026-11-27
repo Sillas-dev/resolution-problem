@@ -1,0 +1,11 @@
+# turnos (somente anexacao). O Mundo acrescenta `FIM-TURNO-MUNDO rodada=NN` como ULTIMA escrita de cada turno.
+FIM-TURNO-MUNDO rodada=00
+FIM-TURNO-MUNDO rodada=01
+FIM-TURNO-MUNDO rodada=02
+FIM-TURNO-MUNDO rodada=03
+FIM-TURNO-MUNDO rodada=04
+FIM-TURNO-MUNDO rodada=05
+FIM-TURNO-MUNDO rodada=06
+FIM-TURNO-MUNDO rodada=07
+FIM-TURNO-MUNDO rodada=08
+FIM-TURNO-MUNDO rodada=ENCERRAMENTO

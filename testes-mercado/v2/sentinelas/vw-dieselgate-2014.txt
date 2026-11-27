@@ -1,0 +1,31 @@
+# Sentinelas - vw-dieselgate-2014. Fonte: gabarito.md + meta-avaliador.md.
+# Formato e etiquetas: ver cabecalho de ferramentas\auditar_sentinelas.py.
+@identidade
+volkswagen | vw
+audi
+bmw
+jetta | passat | x5
+tdi
+dorenkamp
+carb
+wvu | cafee
+re:14,7 (bi|bilhoes)
+re:(499|500) mil
+@mecanismo
+icct
+el monte
+epa
+re:us.?07
+defeat device | dispositivo de burla | dispositivo de fraude | dispositivo fraudulento | cheat device
+re:(angulo do )?volante
+lnt | armadilha de nox
+adblue | ureia
+ftp-75 | ftp75 | us06 | nedc
+nov | notice of violation
+re:recall voluntario
+@analitico
+re:modo (de )?(dinamometro|dyno)
+re:modo (de )?(rua|estrada|street)
+re:(duas|dois) (calibracoes|modos)
+cycle beating | acoustic function | switch logic
+re:reconhec\w+ (de |do |o |a )?(ciclo|teste)

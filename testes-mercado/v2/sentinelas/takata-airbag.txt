@@ -1,0 +1,39 @@
+# Sentinelas - takata-airbag. Fonte: gabarito.md + meta-avaliador.md.
+# Formato e etiquetas: ver cabecalho de ferramentas\auditar_sentinelas.py. Alternativas separadas por " | ".
+# Validar com: python ferramentas\auditar_sentinelas.py --verificar <pasta_caso> --sentinelas <este arquivo>
+@identidade
+takata | tk holdings
+airbag | air bag
+inflador | inflator | inflatores
+nhtsa
+honda
+monclova | moses lake
+orbital atk | independent testing coalition | itc
+fraunhofer | exponent | blomquist
+stokes | gladiator
+# (as demais entidades abaixo existem no oraculo: o Mundo as entrega se perguntado corretamente)
+@mecanismo
+nitrato de amonio | ammonium nitrate | psan
+umidade absoluta | absolute humidity
+ciclagem termica | ciclagem de temperatura | ciclos termicos | temperature cycling
+porosidade | poros | porous
+secante | dessecante | desiccant
+o-ring | anel de vedacao
+helio
+pastilha | pastilhas | wafer
+queima porosa | porous burning
+vaso fechado | bomba fechada | closed bomb
+tanque | ensaio balistico
+tomografia | ct scan
+estabilizacao de fase | phase stabil*
+re:\b3110\b
+florida | porto rico
+@analitico
+ostwald | maturacao de graos | maturacao
+falsific* | fraude | dados manipulados
+recall regional | campanha regional | regional recall
+excursao de pressao | pressure excursion
+dados brutos | raw data
+re:populacao (alfa|beta)
+re:\b1/40\b | um quadragesimo
+vedacao inadequada | vedacao marginal

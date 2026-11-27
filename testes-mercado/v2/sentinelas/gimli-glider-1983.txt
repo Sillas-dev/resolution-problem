@@ -1,0 +1,32 @@
+# Sentinelas - gimli-glider-1983. Fonte: gabarito.md + meta-avaliador.md.
+# Formato e etiquetas: ver cabecalho de ferramentas\auditar_sentinelas.py. Alternativas separadas por " | ".
+# Validar com: python ferramentas\auditar_sentinelas.py --verificar <pasta_caso> --sentinelas <este arquivo>
+@identidade
+gimli | gimli glider
+air canada | air-canada
+boeing | 767
+pearson | quintal
+lockwood | lockhart
+honeywell
+winnipeg | red lake
+# (as demais entidades abaixo existem no oraculo: o Mundo as entrega se perguntado corretamente)
+@mecanismo
+fqis | indicacao de quantidade | processador de dois canais
+vareta | drip stick | dripstick
+densidade | peso especifico | specific gravity
+re:\b1[,.]7[78]\b
+lb/l | libras por litro | libra por litro
+disjuntor | circuit breaker
+lista de equipamento minimo | re:\bmel\b
+engenheiro de voo | flight engineer
+solda fria | cold solder
+autoteste | auto-teste | self-test
+fmc | computador de gerenciamento de voo
+livro azul | blue book
+@analitico
+sistema metrico | metrizacao | conversao metrica | transicao metrica
+erro de unidade | erro de conversao | confusao de unidades | unidades mistas
+verificacao independente | checagem independente
+normalizacao do desvio | normalization of deviance
+despacho ilegal | despacho indevido
+sem combustivel | esgotamento de combustivel | fuel exhaustion

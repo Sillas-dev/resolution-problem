@@ -1,0 +1,33 @@
+# Sentinelas - knight-capital-2012. Fonte: gabarito.md + meta-avaliador.md.
+# Formato e etiquetas: ver cabecalho de ferramentas\auditar_sentinelas.py. Alternativas separadas por " | ".
+# Validar com: python ferramentas\auditar_sentinelas.py --verificar <pasta_caso> --sentinelas <este arquivo>
+@identidade
+knight | knight capital
+# (as demais entidades abaixo existem no oraculo: o Mundo as entrega se perguntado corretamente)
+@mecanismo
+getco | kcg
+jefferies
+wizzard
+molycorp
+re:us\$ ?4(40|60)
+re:397 ?(milhoes|mi\b)
+smars
+smars-08
+power peg | powerpeg
+power peg disabled
+rlp | retail liquidity program
+33 account
+pmon
+bnet
+re:\b212 (ordens )?(parent|pai)
+quantidade cumulativa | cumulative quantity
+re:(oito|8) servidores
+re:\b2003\b
+re:\b2005\b
+15c3-5
+re:regra de acesso ao mercado
+@analitico
+codigo morto | dead code | codigo legado | codigo nao utilizado
+re:flag (antigo|reaproveitado|reutilizado)
+re:servidor(es)? sem (o )?codigo (novo)?
+deploy manual | instalacao manual

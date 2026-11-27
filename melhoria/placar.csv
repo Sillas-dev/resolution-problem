@@ -1,0 +1,9 @@
+ciclo,caso,versao,problema_pct,solucao_pct,rodadas,pedidos,mudanca_aplicada,decisao
+1,therac-25,F3,72.2,62.5,4,18,C4 (F3->F4),implementar
+2,vw-dieselgate-2014,F4,50,66.7,4,16,-,descartar
+3,ariane-5-voo-501,F4,77.8,83.3,5,20,C5 (F4->F5),implementar
+4,takata-airbag,F5,72.2,75,5,30,- (protocolo PROT-C4),descartar
+5,gimli-glider-1983,F5,83.3,87.5,5,20,- (protocolo PROT-C4b),descartar
+6,equifax-2017,F6,66.7,87.5,5,20,- (F6 mantida; efeito nao separavel da troca de caso),descartar
+7,tylenol-1982,F6,72.2,87.5,5,20,- (F6 mantida; efeito nao separavel da troca de caso),descartar
+8,knight-capital-2012,F7,88.9,87.5,4,16,"E1 (F6->F7): camada organizacional ate a R2; F7 mantida, nao demonstrada; efeito nao separavel da troca de caso",implementar

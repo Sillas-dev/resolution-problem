@@ -1,0 +1,29 @@
+# Sentinelas - hyatt-regency-1981. Fonte: gabarito.md + meta-avaliador.md.
+# Formato e etiquetas: ver cabecalho de ferramentas\auditar_sentinelas.py.
+@identidade
+hyatt | regency
+kansas city
+crown center
+havens
+wrw
+gillum | g.c.e. | gce
+duncan
+@mecanismo
+nbs | bss 143
+viga-caixa | viga caixa | box beam | re:viga em caixa
+re:haste(s)? (unica|continua|dupla)s?
+re:duas hastes | re:hastes? deslocadas?
+arruela*
+re:solda longitudinal | re:penetracao (rasa|da solda)
+kips | re:\bkip\b
+mc8x8.5 | re:mc ?8 ?x ?8
+re:1,67
+desenho de oficina | desenhos de oficina | shop drawing*
+re:telefonema | re:ligacao telefonica
+carimbad*
+aisc
+re:\b1979\b
+@analitico
+re:colapso progressivo
+re:dobr\w+ (a )?carga (na )?(conexao|haste)
+re:fast.?track

@@ -1,0 +1,2 @@
+e6ea98e0214d2dfae016923ed664ebf4ea5300947dbcbf09c37286fb2e37a1b7  .claude\skills\resolver-problema\SKILL.md
+8962b3e85e7c618a10d1611ffa4b77ff5f36f04d9a0a074abae3d6186b6dd37b  tools\ps.py

@@ -1,0 +1,10 @@
+ciclo,caso,braco,rep,run,versao,problema_pct,solucao_pct,rodadas,pedidos,observacao
+F2,ariane-5-voo-501,A,2,41-A,F5,94.4,83.3,5,19,"A rep2; conferir-c4 OK; pedidos escritos 19 (45 componentes no mundo-log); T0+24,5d"
+F2,ariane-5-voo-501,A,3,44-A,F5,83.3,83.3,5,20,A rep3; conferir-c4 OK; T0+37d
+F2,ariane-5-voo-501,B,1,47-B,F5,83.3,83.3,5,19,"B controle; conferir-c4 OK; pedidos escritos 19 (41 componentes); T0+31,5d; sem FORMAL nem pergunta a equipe SRI/gestao (Q4,Q7,Q9=0,5)"
+F2,gimli-glider-1983,A,2,43-A,F5,94.4,87.5,5,20,Gimli A rep2; conferir-c4 OK
+F2,gimli-glider-1983,A,3,46-A,F5,77.8,87.5,5,20,Gimli A rep3; conferir-c4 OK
+F2,gimli-glider-1983,B,1,49-B,F5,83.3,75,5,20,Gimli controle B; conferir-c4 OK; log 69 componentes
+F2,takata-airbag,A,2,42-A,F5,72.2,87.5,5,20,A rep2; conferir-c4 OK; ver avaliacao-curta-42
+F2,takata-airbag,A,3,45-A,F5,77.8,87.5,5,20,A rep3; conferir-c4 OK
+F2,takata-airbag,B,1,48-B,F5,66.7,75,5,20,controle B; 20 pedidos escritos/68 componentes no log; conferir-c4 OK; 1a contencao so na R2
